@@ -1,0 +1,15 @@
+{"task":"Create a Pairwise Testing exercise for flight booking with destination, travel class, and pament method","title":"Pairwise Testing Exercise with Copilot Tasks","task_context":"Scenario: Flight booking system. Parameters: Destination (Paris, London, Dubai), Travel Class (Economy, Business, First), Payment Method (Credit Card, PayPal, Bank Transfer). Goal: Generate minimized set of test cases using Pairwise Testing to cover all pairs."} 
+	# Pairwise Testing - Flight Booking
+
+| Test Case | Destination | Travel Class | Payment Method |
+|-----------|-------------|--------------|----------------|
+| 1         | Paris       | Economy      | Credit Card    |
+| 2         | Paris       | Business     | PayPal         |
+| 3         | Paris       | First        | Bank Transfer  |
+| 4         | London      | Business     | Bank Transfer  |
+| 5         | London      | First        | Credit Card    |
+| 6         | London      | Economy      | PayPal         |
+| 7         | Dubai       | First        | PayPal         |
+| 8         | Dubai       | Economy      | Bank Transfer  |
+| 9         | Dubai       | Business     | Credit Card
+
